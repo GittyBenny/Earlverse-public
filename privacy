@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EarlVerse — Privacy Policy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <nav>
+            <strong>EarlVerse.</strong>
+            <a href="index.html">Home</a>
+        </nav>
+
+        <section class="policy">
+            <span class="badge">PRIVACY & SECURITY</span>
+            <h1>Privacy Policy</h1>
+            <p>Effective December 11, 2026</p>
+
+            <article class="card">
+                <h2>1. About EarlVerse</h2>
+                <p>EarlVerse is a privately operated,
+                self-hosted application for personal
+                productivity, calendar synchronization
+                and infrastructure management.</p>
+            </article>
+
+            <article class="card">
+                <h2>2. Information accessed</h2>
+                <p>When a user authorizes Google Calendar
+                integration, EarlVerse may access:</p>
+                <ul>
+                    <li>Google account identification information.</li>
+                    <li>Calendar names and identifiers.</li>
+                    <li>Calendar events, descriptions and locations.</li>
+                    <li>Event dates, times and reminders.</li>
+                    <li>Calendar access permissions.</li>
+                    <li>OAuth access and refresh tokens.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h2>3. How information is used</h2>
+                <p>Google Calendar information is used to:</p>
+                <ul>
+                    <li>Display authorized calendars and events.</li>
+                    <li>Synchronize calendar information.</li>
+                    <li>Create, edit and delete events when requested.</li>
+                    <li>Provide calendar and reminder functionality.</li>
+                    <li>Maintain authorized account connections.</li>
+                </ul>
+                <p>Google user data is not used for advertising,
+                sold to third parties or used to train
+                artificial intelligence models.</p>
+            </article>
+
+            <article class="card">
+                <h2>4. Data storage and security</h2>
+                <p>Account configuration and authentication
+                credentials are stored on privately managed
+                infrastructure. Access to the application
+                is restricted through authentication and
+                private network access controls.</p>
+                <p>Information may be retained in operational
+                databases and infrastructure backups.</p>
+                <p>No security system can guarantee absolute
+                protection against unauthorized access.</p>
+            </article>
+
+            <article class="card">
+                <h2>5. Data sharing</h2>
+                <p>EarlVerse communicates with Google services
+                to provide authorized calendar functionality.
+                Google user data is not sold or disclosed
+                for advertising purposes.</p>
+                <p>Any transfer of Google user data must be
+                limited to authorized application functionality,
+                security requirements or applicable law.</p>
+            </article>
+
+            <article class="card">
+                <h2>6. Data retention and deletion</h2>
+                <p>Account information and credentials are
+                retained as needed to maintain authorized
+                application functionality.</p>
+                <p>Users may request removal of their stored
+                account information by contacting the
+                EarlVerse administrator. Backup copies may
+                remain until the applicable backup retention
+                period expires.</p>
+                <p>Removing an EarlVerse account connection
+                is separate from deleting events stored
+                in Google Calendar.</p>
+            </article>
+
+            <article class="card">
+                <h2>7. Revoking Google access</h2>
+                <p>Users may revoke EarlVerse's authorization
+                through their Google Account settings.</p>
+                <a href="https://myaccount.google.com/connections">
+                    Manage Google account connections
+                </a>
+                <p>Revoking authorization prevents future
+                authorized access but does not automatically
+                remove previously stored local information.</p>
+            </article>
+
+            <article class="card">
+                <h2>8. Google API Limited Use</h2>
+                <p>EarlVerse's use and transfer of information
+                received from Google APIs will adhere to the
+                Google API Services User Data Policy,
+                including the Limited Use requirements.</p>
+                <a href="https://developers.google.com/terms/api-services-user-data-policy">
+                    Google API Services User Data Policy
+                </a>
+            </article>
+
+            <article class="card">
+                <h2>9. Policy updates</h2>
+                <p>This policy may be updated when application
+                functionality or data handling practices change.
+                The effective date will reflect the latest
+                revision.</p>
+            </article>
+
+            <article class="card">
+                <h2>10. Contact</h2>
+                <p>For privacy questions, account removal
+                or data deletion requests, contact the
+                EarlVerse administrator using the support
+                email displayed on the Google OAuth
+                consent screen.</p>
+            </article>
+        </section>
+
+        <footer>
+            <span>© 2026 EarlVerse</span>
+            <a href="index.html">Home</a>
+        </footer>
+    </main>
+</body>
+</html>
